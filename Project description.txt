@@ -1,0 +1,9 @@
+Choose 5 classes from https://quickdraw.withgoogle.com/data
+
+Build 1 GAN and 1 VAE to generate new samples of these classes
+Write a Jupyter notebook with the following content:
+Data loading and preparation
+Models
+Training and test
+For each of these steps, provide a code + comments. Comparison of multiples models will be appreciated. Comments are related to the architectures of the models, the optimization of hyper parameters, the performance evaluation ...
+Provide also a h5 file of your best model (1 file for the best VAE, one file for the GAN)
